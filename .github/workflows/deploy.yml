@@ -26,7 +26,7 @@ jobs:
           node-version: 22
       - name: Cài đặt thư viện và Build dự án
         run: |
-          npm install --legacy-peer-deps
+          npm ci --legacy-peer-deps
           NODE_OPTIONS="--experimental-strip-types" npm run build
       - name: Chép bài hát demo
         run: cp -r spessasynth-demo-songs dist/
