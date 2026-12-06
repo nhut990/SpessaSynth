@@ -410,7 +410,7 @@ export class Manager {
             const h = window.location.hostname;
             // Domain correction
             if (
-                h !== "spessasus.github.io" &&
+                h !== "spessasus.github.io" && h !== "nhut990.github.io" &&
                 h !== "localhost" &&
                 h !== "127.0.0.1"
             ) {
