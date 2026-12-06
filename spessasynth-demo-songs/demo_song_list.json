@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Your Destiny (2026) - spessasus",
+    "fileName": "Your Destiny (2026).rmi",
+    "credits": "Original by Nokia, remixed by spessasus (me)\nThe new demo song for the 4.4.0 update,\nshowcasing the new User Drum Set feature.\nRemastered for the latest SpessaSynth.",
+    "fullMIDISupport": true
+  },
+  {
+    "name": "The HYBRID Collage - S. Christian Collins",
+    "fileName": "The HYBRID Collage (v2.0).mid",
+    "credits": "Arranged and composed by: S. Christian Collins\nfor the GeneralUserGS sound bank."
+  },
+  {
+    "name": "Dance - Creative Technology",
+    "fileName": "Dance.mid",
+    "credits": "Created by Creative Technology Ltd. in 1994 for AWE32 demo disk.\nIncluded as demo in GeneralUserGS."
+  },
+  {
+    "name": "J-Cycle - Mitsuru Sakaue",
+    "fileName": "J-Cycle.mid",
+    "credits": "Created by Mitsuru Sakaue for Roland Corporation in 1993.\nIncluded as demo in GeneralUserGS."
+  },
+  {
+    "name": "The Name's Bond... James Bond",
+    "fileName": "Bond.mid",
+    "credits": "Original song: \"The Name's Bond... James Bond\" - David Arnold\nArrangement: Unknown (no author stated in the MIDI file).\n\nIncluded as demo song in GeneralUserGS."
+  },
+  {
+    "name": "Breakout",
+    "fileName": "Breakout.mid",
+    "credits": "By Edizioni Milano Publishing (C) 1994 INTERNATIONAL MIDI HITS\n\nIncluded as demo song in GeneralUserGS."
+  },
+  {
+    "name": "Jump!",
+    "fileName": "Jump!.mid",
+    "credits": "Arrangement: Unknown (no author stated in the MIDI file).\n\nIncluded as demo song in GeneralUserGS."
+  },
+  {
+    "name": "Roof Garden - Al Jarreau",
+    "fileName": "majicalljarr.mid",
+    "credits": "Original song: Al Jarreau\n\nArranged by: (C) 1993 Edirol\n\nIncluded as demo song in GeneralUserGS."
+  },
+  {
+    "name": "To Make the End of Battle - Ys II",
+    "fileName": "To Make the End of Battle.mid",
+    "credits": "Original song: YS II by Yuzo Koshiro (C)NIHON Falcom\n\nArranged for SC-88 by kou1.\n\nIncluded as demo song in GeneralUserGS."
+  },
+  {
+    "name": "Umi No Mieru Machi",
+    "fileName": "Umi no Mieru Machi.mid",
+    "credits": "Original song: From \"Kiki's Delivery Service\" Joe Hisaishi\n\nArranged by: (C)1991 Roland Corporation\n\nIncluded as demo song in GeneralUserGS."
+  },
+  {
+    "name": "A Cruel Angel's Thesis - Evangelion",
+    "fileName": "ASUKA_88.mid",
+    "credits": "Original song: Hidetoshi Satō, \tToshiyuki Ōmori\nFrom \"Neon Genesis Evangelion\"\nArrangement: ZEL.",
+    "fullMIDISupport": true
+  },
+  {
+    "name": "TV WORLD - DELTARUNE",
+    "fileName": "TV WORLD.rmi",
+    "credits": "Original song: Toby Fox\nRecreation: Storm (@stormstudios1 on YouTube)\nRearranged for GS MIDI by spessasus (me)\nSamples come from LiveHQ v2.5, FluidR3_GM and GeneralUserGS.\nConverted to RMIDI via SpessaSynth.",
+    "loop": true
+  },
+  {
+    "name": "Hybrid Song/Funky Stars - Quazar of Sanxion",
+    "fileName": "hybrid song.xm",
+    "credits": "Original song: Quazar of Sanxion",
+    "loop": true,
+    "fullMIDISupport": true
+  },
+  {
+    "name": "Let Me Say - Niko Boese",
+    "fileName": "LETMESAY.rmi",
+    "credits": "Original song: Niko Boese\nTaken from RIFF MIDI DLS on archive.org."
+  },
+  {
+    "name": "Apoplexy - Bee Hunter",
+    "fileName": "apoplexy.mod",
+    "credits": "Original song: Bee Hunter",
+    "fullMIDISupport": true
+  },
+  {
+    "name": "Bladeswede Remix - Allister Brimble",
+    "fileName": "projectx.mod",
+    "credits": "Original song: Allister Brimble",
+    "fullMIDISupport": true,
+    "loop": true
+  }
+]
