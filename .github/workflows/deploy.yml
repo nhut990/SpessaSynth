@@ -28,6 +28,8 @@ jobs:
         run: |
           npm install --legacy-peer-deps
           NODE_OPTIONS="--experimental-strip-types" npm run build
+      - name: Chép bài hát demo
+        run: cp -r spessasynth-demo-songs dist/
       - name: Đóng gói sản phẩm
         uses: actions/upload-pages-artifact@v3
         with:
