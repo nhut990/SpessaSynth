@@ -391,8 +391,7 @@ if (saved !== null) {
     });
 }
 // Get locale from saved settings, otherwise default to Vietnamese
-const initLocale: LocaleCode = (saved?.interface?.language ??
-    "vi") as LocaleCode;
+const initLocale: LocaleCode = saved?.interface?.language ?? "vi";
 
 // Remove the old files
 fileInput.value = "";
