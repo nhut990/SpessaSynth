@@ -70,7 +70,7 @@ export const DEFAULT_SAVED_SETTINGS: SavedSettings = {
     },
     interface: {
         layout: "downwards",
-        language: "en",
+        language: "vi",
         mode: "dark"
     },
     midi: {
