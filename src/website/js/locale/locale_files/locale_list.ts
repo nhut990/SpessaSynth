@@ -5,6 +5,7 @@ import { localeFrench } from "./locale_fr/locale.js";
 import { localePortuguese } from "./locale_pt/locale.js";
 import { localeChinese } from "./locale_zh/locale.js";
 import { localeItalian } from "./locale_it/locale.js";
+import { localeVietnamese } from "./locale_vi/locale.js";
 
 export const DEFAULT_LOCALE = "en";
 export const localeList = {
@@ -14,7 +15,8 @@ export const localeList = {
     fr: localeFrench,
     pt: localePortuguese,
     zh: localeChinese,
-    it: localeItalian
+    it: localeItalian,
+    vi: localeVietnamese
 };
 
 export type LocaleCode = keyof typeof localeList;
